@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main / Admin theme — no action bar -->
+    <style name="Theme.ElderlyPhone" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_color</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="android:windowBackground">@color/background_color</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <!-- Incoming-call theme — full-screen dark overlay -->
+    <!-- windowShowWhenLocked / windowTurnScreenOn removed: set programmatically
+         in IncomingCallActivity.onCreate() via setShowWhenLocked() / setTurnScreenOn()
+         (API 27+) and WindowManager flags (older devices). -->
+    <style name="Theme.IncomingCall" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/incoming_call_background</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+</resources>

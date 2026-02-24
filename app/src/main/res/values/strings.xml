@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Elderly Phone</string>
+
+    <!-- User (home) screen -->
+    <string name="no_contacts_message">No contacts have been set up yet.\n\nPlease ask your administrator to configure this device.</string>
+
+    <!-- Incoming call -->
+    <string name="incoming_call">Incoming call</string>
+    <string name="unknown_caller">Unknown</string>
+    <string name="answer">Answer</string>
+    <string name="decline">Decline</string>
+    <string name="answer_call">Answer call</string>
+    <string name="decline_call">Decline call</string>
+
+    <!-- Admin mode -->
+    <string name="admin_title">Admin — Select Contacts</string>
+    <string name="admin_subtitle">Check the contacts to show on the home screen (scroll to see all):</string>
+    <string name="save_contacts">Save &amp; Exit Admin Mode</string>
+    <string name="done">Done</string>
+    <string name="contacts_permission_required">Contacts permission is required to display contacts.</string>
+</resources>
